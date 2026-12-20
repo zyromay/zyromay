@@ -8,8 +8,12 @@ A Windows palette for the little jobs that interrupt creative work. I can cut ou
 
 **Try it**　Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Space</kbd> with Winky running.
 
+<p align="center">
+  <a href="https://getwinky.me">Website</a>  &nbsp; &middot; &nbsp;  <a href="https://www.youtube.com/@winkytools">YouTube</a>  &nbsp; &middot; &nbsp;  <a href="https://www.instagram.com/winkytools/">Instagram</a>  &nbsp; &middot; &nbsp;  <a href="https://www.tiktok.com/@winkytools">TikTok</a>
+</p>
+
 ---
 
 **On my workbench**　C# · .NET · WPF · ONNX Runtime · Photoshop UXP
 
-[Explore Winky](https://getwinky.me)　 /　 [My projects](https://github.com/zyromay?tab=repositories)
+[View my projects](https://github.com/zyromay?tab=repositories)
