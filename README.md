@@ -1,11 +1,25 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-night.webp">
-  <img src="assets/banner-day.webp" width="100%" alt="Ciao, I’m Luca. Design, code and tools for creatives.">
+  <img src="assets/banner-day.webp" width="100%" alt="Hi, I’m Luca. Design, code and tools for creatives. A dock with Illustrator, Photoshop, InDesign, Premiere Pro, Blender, Fusion, C#, Python, PyTorch and Claude Code, which has 99+ notifications.">
 </picture>
 </p>
 
+<p>
+  <a href="https://github.com/zyromay/Winky"><img src="assets/btn-winky.png" alt="Winky" height="46"></a>
+  <a href="https://github.com/zyromay/WinkyUpscaler-2"><img src="assets/btn-upscaler.png" alt="WinkyUpscaler 2" height="46"></a>
+  <a href="https://github.com/HerRei/local-upscale/pull/296"><img src="assets/btn-localsr.png" alt="My pull request to LocalSR" height="46"></a>
+</p>
+
 I design and code from Como, Italy. I build the tools I wish I had open while designing: small, quick, and one shortcut away.
+
+## What I work with
+
+- **Design:** Illustrator, Photoshop, InDesign
+- **Video and 3D:** Premiere Pro, Blender, Fusion
+- **Code:** C#, .NET, WPF, DirectX 12, Python
+- **AI models:** PyTorch, ONNX Runtime
+- **AI coding:** Codex and Claude Code (certified Claude Code abuser)
 
 ## [Winky](https://github.com/zyromay/Winky)
 
@@ -37,12 +51,6 @@ Those benchmarks shrink clean photos. On real camera photos the lead disappears,
 ## Open source
 
 I also contributed to [LocalSR](https://github.com/HerRei/local-upscale), an offline upscaling app for macOS, Windows and Linux. [My pull request](https://github.com/HerRei/local-upscale/pull/296) lets the WinkyUpscaler models use its Intel NPU route.
-
-## What I work with
-
-| Windows apps | AI models | Creative tools |
-| --- | --- | --- |
-| C#, .NET, WPF, DirectX 12 | Python, PyTorch, ONNX Runtime | Photoshop plugins (UXP) |
 
 ## Follow Winky
 
