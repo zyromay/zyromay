@@ -1,4 +1,4 @@
-# Hi, I’m Luca
+<img src="assets/banner.webp" width="100%" alt="Hi, I’m Luca. Design, code and tools for creatives.">
 
 I design and code tools for creatives, with Adobe apps, C# and Python. Certified Claude Code abuser.
 
