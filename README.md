@@ -8,44 +8,23 @@
   <a href="https://github.com/zyromay/WinkyUpscaler-2"><img src="assets/btn-upscaler.png" alt="WinkyUpscaler 2" height="46"></a>
 </p>
 
-I design and code from Como, Italy. I build the tools I wish I had open while designing: small, quick, and one shortcut away.
+I build the tools I wish I had open while designing.
 
-## What I work with
+**I work with** Illustrator, Photoshop, InDesign, Premiere Pro, Blender, Fusion, C#, Python and PyTorch. Certified Claude Code abuser.
 
-- **Design:** Illustrator, Photoshop, InDesign
-- **Video and 3D:** Premiere Pro, Blender, Fusion
-- **Code:** C#, .NET, WPF, DirectX 12, Python
-- **AI models:** PyTorch, ONNX Runtime
-- **AI coding:** Codex and Claude Code (certified Claude Code abuser)
+### [Winky](https://github.com/zyromay/Winky)
 
-## [Winky](https://github.com/zyromay/Winky)
-
-Free photo and video tools for Windows. Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Space</kbd> anywhere, pick a tool, and go back to what you were doing.
-
-- **Compress** photos and videos, and see the size before you save
-- **Convert** and resize to the format you need
-- **Upscale** photos 2× or 4×
-- **Remove backgrounds** and send an editable mask to Photoshop
-- **Save from a link** as MP4 or MP3
-
-Your photos and videos are processed on your PC. No account, no watermark, and the code is open source.
+Free photo and video tools for Windows: compress, convert, upscale, remove backgrounds and save from a link.
 
 <p>
   <a href="https://getwinky.me/download/winky"><img src="assets/btn-download.png" alt="Download for Windows" width="260"></a>
 </p>
 
-## [WinkyUpscaler 2](https://github.com/zyromay/WinkyUpscaler-2)
+### [WinkyUpscaler 2](https://github.com/zyromay/WinkyUpscaler-2)
 
-The two 4× upscaling models inside Winky. I trained them from scratch and released the weights under Apache 2.0, so you can use them in your own projects too.
+The open 4× upscaling models inside Winky, trained from scratch. [See the benchmarks](https://github.com/zyromay/WinkyUpscaler-2/blob/main/BENCHMARKS.md).
 
 <a href="https://github.com/zyromay/WinkyUpscaler-2"><img src="assets/upscale.webp" width="100%" alt="Close-up of an eye. The left half is the small original, the right half is the same photo upscaled 4 times with WinkyUpscaler 2 Detailed, with sharper lashes and iris."></a>
-
-- **Detailed** ranks first for quality in my tests on three classic benchmarks, and runs about 5× faster than Real-ESRGAN x4plus.
-- **Fast** has only 1.62 million parameters and runs about 23× faster than Real-ESRGAN x4plus.
-
-Those benchmarks shrink clean photos. On real camera photos the lead disappears, and I published [all the results and limits](https://github.com/zyromay/WinkyUpscaler-2/blob/main/BENCHMARKS.md).
-
-## Follow Winky
 
 <p>
   <a href="https://getwinky.me"><img src="assets/btn-website.png" alt="Website" width="140"></a>
