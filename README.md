@@ -1,14 +1,11 @@
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-night.webp">
-  <img src="assets/banner-day.webp" width="100%" alt="Hi, I’m Luca. Design, code and tools for creatives. A dock with Illustrator, Photoshop, InDesign, Premiere Pro, Blender, Fusion, C#, Python, PyTorch and Claude Code, which has 99+ notifications.">
-</picture>
+  <a href="https://github.com/zyromay#gh-dark-mode-only"><img src="assets/banner-night.webp" width="100%" alt="Hi, I’m Luca. Design, code and tools for creatives. A dock with Illustrator, Photoshop, InDesign, Premiere Pro, Blender, Fusion, C#, Python, PyTorch and Claude Code, which has 99+ notifications."></a>
+  <a href="https://github.com/zyromay#gh-light-mode-only"><img src="assets/banner-day.webp" width="100%" alt="Hi, I’m Luca. Design, code and tools for creatives. A dock with Illustrator, Photoshop, InDesign, Premiere Pro, Blender, Fusion, C#, Python, PyTorch and Claude Code, which has 99+ notifications."></a>
 </p>
 
 <p>
   <a href="https://github.com/zyromay/Winky"><img src="assets/btn-winky.png" alt="Winky" height="46"></a>
   <a href="https://github.com/zyromay/WinkyUpscaler-2"><img src="assets/btn-upscaler.png" alt="WinkyUpscaler 2" height="46"></a>
-  <a href="https://github.com/HerRei/local-upscale/pull/296"><img src="assets/btn-localsr.png" alt="My pull request to LocalSR" height="46"></a>
 </p>
 
 I design and code from Como, Italy. I build the tools I wish I had open while designing: small, quick, and one shortcut away.
@@ -47,10 +44,6 @@ The two 4× upscaling models inside Winky. I trained them from scratch and relea
 - **Fast** has only 1.62 million parameters and runs about 23× faster than Real-ESRGAN x4plus.
 
 Those benchmarks shrink clean photos. On real camera photos the lead disappears, and I published [all the results and limits](https://github.com/zyromay/WinkyUpscaler-2/blob/main/BENCHMARKS.md).
-
-## Open source
-
-I also contributed to [LocalSR](https://github.com/HerRei/local-upscale), an offline upscaling app for macOS, Windows and Linux. [My pull request](https://github.com/HerRei/local-upscale/pull/296) lets the WinkyUpscaler models use its Intel NPU route.
 
 ## Follow Winky
 
